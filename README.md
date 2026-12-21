@@ -6,8 +6,6 @@
 
 Backend Geliştirme · ERP / MRP Sistemleri · Veritabanı Mimarisi
 
-<img src="https://komarev.com/ghpvc/?username=elfesyaesen&label=Profil%20Ziyaret&color=0e75b6&style=flat-square" alt="Profil ziyaret sayısı"/>
-
 </div>
 
 ---
