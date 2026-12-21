@@ -7,11 +7,6 @@
 **Backend Engineering · ERP / MRP · Database Architecture · Full-Stack Development**
 
 10+ Yıllık Profesyonel Yazılım Geliştirme Deneyimi
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/elfesyaesen)
-[![PHP](https://img.shields.io/badge/PHP_8.3-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://www.php.net/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
-
 </div>
 
 ---
@@ -174,15 +169,24 @@ Döviz kuru verilerine yönelik API projesi.
 
 ---
 
-## İletişim
+## İletişim ve Sosyal Medya
 
-<div align="center">
+\<div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/elfesyaesen)
+\<a href="[https://github.com/elfesyaesen](https://github.com/elfesyaesen)">   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/> \</a> \<a href="[https://www.linkedin.com/in/elfesya-esen-706bba263/](https://www.linkedin.com/in/elfesya-esen-706bba263/)">   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/> \</a> \<a href="[https://www.youtube.com/@elfesyaesen](https://www.youtube.com/@elfesyaesen)">   \<img src="[https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge\&logo=youtube\&logoColor=white)" alt="YouTube"/> \</a>
 
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@elfesyaesen)
+\</div>
 
-</div>
+---
+
+\<div align="center">
+
+### Yazılım sadece kod yazmak değil, doğru mimariyi oluşturmaktır.
+
+**Kurumsal yazılım çözümleri, güçlü veritabanı mimarileri ve sürdürülebilir yazılım altyapıları geliştiriyorum.**
+
+\</div>
+
 
 ---
 
